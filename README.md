@@ -1,0 +1,1 @@
+Este aplicativo em Kotlin foi desenvolvido para a matéria de tópicos especiais - 5º Semestre. O objetivo deste aplicativo é coletar os dados via bluetooth vindos de uma placa PCM simulada em um ESP32 e mostrar os valores recebidos que foram simulados dentro do ESP32.
